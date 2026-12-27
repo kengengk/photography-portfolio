@@ -1,3 +1,6 @@
 .DS_Store
 Thumbs.db
-.vscode/
+.vscode/*
+!.vscode/
+!.vscode/extensions.json
+_site/
