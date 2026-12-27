@@ -1,26 +1,13 @@
+﻿# Photography Portfolio Website
 
-# Photography Portfolio Website
+Version 2.0 — a responsive photography portfolio built with HTML, CSS, and JavaScript.
 
-My first web development project.
+## Pages
 
-## About
+- `index.html` — home page and selected work preview
+- `portfolio/index.html` — portfolio cover
+- `portfolio/portfolio-01.html` through `portfolio/portfolio-04.html` — individual projects
+- `about/index.html` — photographer bio
+- `contact/index.html` — contact information and social links
 
-A personal photography portfolio website
-built using HTML, CSS and JavaScript.
-
-## Technologies
-
-- HTML5
-- CSS3
-- JavaScript
-
-## Features
-
-- Responsive design
-- Photography gallery
-- About section
-- Contact section
-
-## Status
-
-Version 1.0 - Initial development
+Shared styles and navigation behavior live in `style.css` and `script.js` at the project root. Portfolio images live in `assets/portfolio/`.
